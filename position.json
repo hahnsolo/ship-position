@@ -6,13 +6,13 @@
   "flag": "Canada",
   "homePort": "Montreal",
   "fresh": true,
-  "checkedUtc": "2026-12-17T21:05:29Z",
-  "lat": 42.7821,
-  "lon": -80.07695,
+  "checkedUtc": "2026-12-18T00:59:31Z",
+  "lat": 42.78211,
+  "lon": -80.07694,
   "sog": 0,
-  "cog": 138.1,
+  "cog": 29.1,
   "heading": 345,
   "status": "Underway",
-  "reportedUtc": "2026-12-17T21:05:16Z",
+  "reportedUtc": "2026-12-18T00:56:58Z",
   "destination": "Burns Harbor"
 }
