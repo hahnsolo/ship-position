@@ -6,13 +6,13 @@
   "flag": "Canada",
   "homePort": "Montreal",
   "fresh": true,
-  "checkedUtc": "2026-12-22T03:49:20Z",
-  "lat": 43.30961,
-  "lon": -79.58369,
-  "sog": 11.1,
-  "cog": 273.5,
-  "heading": 274,
+  "checkedUtc": "2026-12-22T11:18:10Z",
+  "lat": 43.28394,
+  "lon": -79.82036,
+  "sog": 0.5,
+  "cog": 89.1,
+  "heading": 108,
   "status": "Underway",
-  "reportedUtc": "2026-12-22T03:49:17Z",
-  "destination": "Hamilton"
+  "reportedUtc": "2026-12-22T11:18:07Z",
+  "destination": "Sandusky"
 }
